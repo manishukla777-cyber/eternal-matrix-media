@@ -1,6 +1,8 @@
-// Update these once before publishing. Keep the values inside quotes.
+// EMM contact settings. Update email when the official business inbox is ready.
 window.EMM_SETTINGS = {
-  email: "",       // e.g. hello@eternalmatrixmedia.com
-  instagram: "",   // username without @
-  whatsapp: ""     // country code + number, digits only, e.g. 919876543210
+  email: "",
+  instagram: "eternalmatrixmedia",
+  whatsapp: ["919196278552", "918081145175"],
+  founder: "Atharv Shukla",
+  ceo: "Nishkal Shukla"
 };
