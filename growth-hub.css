@@ -1,0 +1,34 @@
+
+/* EMM Growth Hub — editorial extension */
+.growth-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin:48px 0 32px}
+.growth-preview-card{display:block;text-decoration:none;color:inherit;padding:36px;border:1px solid rgba(255,255,255,.13);background:linear-gradient(145deg,rgba(133,83,255,.10),rgba(255,255,255,.015));min-height:250px;transition:border-color .2s,transform .2s}
+.growth-preview-card:hover{border-color:rgba(173,139,255,.65);transform:translateY(-3px)}
+.growth-preview-card>span,.growth-preview-card>b{font-size:10px;letter-spacing:.16em;color:#b69aff}
+.growth-preview-card h3{font:600 clamp(24px,3vw,38px)/1.16 'Plus Jakarta Sans',sans-serif;max-width:400px;margin:28px 0 14px}
+.growth-preview-card p{color:#aaa5b5;line-height:1.8;max-width:440px;font-size:14px}
+.growth-preview-card>b{display:inline-block;margin-top:22px}
+.gh-hero{min-height:760px}.gh-section{padding-top:112px;padding-bottom:112px}
+.gh-tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:48px}
+.gh-tool,.gh-library-card,.case-template{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.018);padding:30px}
+.tool-index,.gh-library-card>span,.case-template>span{font-size:10px;letter-spacing:.15em;color:#b69aff}
+.gh-tool h3,.gh-library-card h3,.case-template h3{font:600 25px/1.25 'Plus Jakarta Sans',sans-serif;margin:18px 0 12px}
+.gh-tool>p,.gh-library-card>p,.case-template p{font-size:14px;line-height:1.8;color:#aaa5b5}
+.tool-fields{display:grid;gap:16px;margin:24px 0}.tool-fields label{display:grid;gap:8px;font-size:12px;color:#d7d3df}
+.tool-fields output{color:#b69aff}.tool-fields input:not([type=range]){width:100%;background:#111018;border:1px solid #393442;color:#fff;padding:13px 14px;font:inherit}
+.tool-fields input[type=range]{width:100%;accent-color:#a987ff}.check-list{display:grid;gap:13px;margin:25px 0}
+.check-list label{display:flex;align-items:flex-start;gap:10px;font-size:13px;line-height:1.5;color:#d1ccd9}
+.check-list input{accent-color:#a987ff;margin-top:3px}.gh-button{margin:5px 0 0;cursor:pointer}
+.tool-result{margin-top:18px;padding:16px;border-left:2px solid #a987ff;background:rgba(169,135,255,.08);font-size:13px;line-height:1.7;color:#d9d4e1;min-height:52px}
+.tool-result strong{font:600 17px 'Plus Jakarta Sans',sans-serif;color:#fff}.tool-result p{margin:7px 0 0}
+.tool-note{display:block;color:#898493;font-size:11px;line-height:1.6;margin-top:12px}
+.gh-library-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:45px}.gh-library-card{padding:28px}
+.gh-library-card details{margin-top:22px;border-top:1px solid rgba(255,255,255,.12);padding-top:15px}
+.gh-library-card summary{cursor:pointer;color:#c3aaff;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.article-body{padding-top:14px;color:#bcb7c5;font-size:13px;line-height:1.8}.article-body h4{color:#fff;font:600 14px 'Plus Jakarta Sans',sans-serif;margin:18px 0 5px}
+.article-body p{margin:0 0 10px}.gh-subhead{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:110px}
+.gh-subhead h2{font:600 clamp(30px,4vw,48px)/1.16 'Plus Jakarta Sans',sans-serif;margin:20px 0}
+.gh-subhead p{font-size:14px;line-height:1.8;color:#aaa5b5}
+.video-placeholder{min-height:230px;border:1px solid rgba(255,255,255,.14);background:radial-gradient(circle at 50% 50%,rgba(126,83,220,.22),transparent 60%),#100e16;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center}
+.video-placeholder span,.video-placeholder small{font-size:10px;letter-spacing:.14em;color:#aaa5b5}.video-placeholder b{font:700 25px 'Plus Jakarta Sans',sans-serif;letter-spacing:.12em}
+.case-template{padding:30px}.case-template ul{padding-left:18px;color:#bcb7c5;font-size:13px;line-height:2}
+@media(max-width:760px){.growth-preview-grid,.gh-tool-grid,.gh-library-grid,.gh-subhead{grid-template-columns:1fr}.growth-preview-card{padding:25px;min-height:0}.gh-section{padding-top:78px;padding-bottom:78px}.gh-tool,.gh-library-card{padding:23px}.gh-hero{min-height:0}.gh-subhead{margin-top:75px;gap:24px}}
